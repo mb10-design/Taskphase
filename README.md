@@ -34,6 +34,18 @@ The report should be clearly structured, technically accurate, and include label
 
 ## Task 3 – Machine Learning Basics: Linear Regression
 
+**Task:**
+
+Build a Linear Regression model using the training dataset and evaluate its performance on the test dataset.
+
+**Evaluation metrics:**
+- Mean Squared Error (MSE)
+- R² score
+
+**Implementation requirements:**
+- Implement the task from scratch using **Pandas and NumPy**.
+- Do **not** use the scikit-learn library.
+
 ----- Task Review -----
 
 ## Task 4 – Logistic Regression
