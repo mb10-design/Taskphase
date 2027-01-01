@@ -1,52 +1,45 @@
 # Task 3 – Question Bank: Linear Regression
 
-**Instructions**
-- All questions are practical coding tasks. Do not submit theory-only answers.
-- Use Python, NumPy, Pandas and Matplotlib where appropriate.
-- Unless a question explicitly permits a library implementation, implement the model yourself using NumPy. Do not use scikit-learn to train the model.
-- Create the datasets directly in code using the values provided or a reproducible random generator.
-- Show the required outputs, metrics and plots. Set a random seed wherever randomness is used.
-
 ## Easy
 
-1. **Fit a line manually:** Create arrays `x = [1, 2, 3, 4, 5]` and `y = [3, 5, 7, 9, 11]`. Calculate the slope and intercept using the least-squares formulas, then predict `y` for `x = 6`.
-2. **Simple Linear Regression:** Implement a function that calculates the slope and intercept from two NumPy arrays. Test it on at least two small datasets.
-3. **Predictions and residuals:** Using a fitted line, predict values for a supplied `x` array. Calculate residuals, absolute errors and squared errors.
-4. **MSE and RMSE:** Write separate functions to calculate MAE, MSE and RMSE for `y_true = [3, -0.5, 2, 7]` and `y_pred = [2.5, 0, 2, 8]`.
-5. **R² score:** Implement the R² score from scratch. Test it on a perfect prediction, a reasonable prediction and a deliberately poor prediction.
-6. **Train-test split:** Generate 100 samples following `y = 4x + 7 + noise`. Shuffle and split them into 80% training and 20% testing data without using scikit-learn.
-7. **Plot the regression line:** Generate a dataset with one input feature, fit a linear regression model and plot the original points and fitted line on the same graph.
-8. **Predict a practical value:** Create a small dataset of house areas and prices. Fit a simple linear regression model and predict the price of a house with an area not present in the dataset.
+1. What is linear regression? Explain the purpose of the independent variable(s) and dependent variable.
+2. Differentiate between simple linear regression and multiple linear regression with suitable examples.
+3. Write the equation of a simple linear regression model and explain the meaning of the slope and intercept.
+4. What do the terms training data, testing data, predicted value and actual value mean in a regression problem?
+5. What is a residual in linear regression? How is it calculated, and what does its sign indicate?
+6. Explain the least-squares principle. Why does linear regression minimise the sum of squared residuals?
+7. What is the difference between interpolation and extrapolation in regression?
+8. Explain the difference between a regression problem and a classification problem. Give two examples of each.
 
 ## Intermediate
 
-1. **Multiple Linear Regression:** Create a dataset with house area, number of bedrooms and age of the house as input features, and price as the target. Implement multiple linear regression using the normal equation.
-2. **Gradient Descent:** Implement linear regression using batch gradient descent. Display the cost after each epoch and plot the cost-versus-epoch curve.
-3. **Compare learning rates:** Train the same model using learning rates 0.001, 0.01 and 0.1. Compare convergence, final loss and stability.
-4. **Feature scaling:** Train a multiple linear regression model on features with very different scales. Compare gradient-descent convergence before and after standardisation.
-5. **Polynomial Regression:** Generate data following a curved relationship. Build polynomial features of degree 2 and degree 3, fit a linear model on them and compare their test errors.
-6. **Categorical feature encoding:** Create a house-price DataFrame containing a categorical location column. Encode the location using one-hot encoding and train a regression model using the encoded features.
-7. **Missing values and outliers:** Create a dataset containing missing feature values and a few extreme target values. Handle missing values, identify outliers using an explicitly stated rule, and compare model performance before and after treatment.
-8. **Residual analysis:** Fit a model and plot residuals against predicted values. Also plot a residual histogram. Identify any visible pattern in the plots and report the error metrics.
+1. Derive the formulas for the slope and intercept of a simple linear regression line using the least-squares method.
+2. Explain the assumptions of linear regression, including linearity, independence, homoscedasticity, normality of residuals and absence of severe multicollinearity.
+3. Explain how Mean Absolute Error (MAE), Mean Squared Error (MSE), Root Mean Squared Error (RMSE) and the coefficient of determination (R²) evaluate a regression model. When would each be useful?
+4. What does a negative R² score indicate? Can a model have a low MSE but a poor R² score? Explain with an example.
+5. Explain the role of gradient descent in linear regression. Describe the effect of learning rate and number of iterations on convergence.
+6. What is feature scaling? Compare normalisation and standardisation, and explain why scaling can help gradient descent.
+7. Explain how categorical variables can be incorporated into a linear regression model. What is one-hot encoding, and why can the dummy variable trap occur?
+8. What are underfitting and overfitting in regression? Explain how training error and testing error help identify them.
 
 ## Advanced
 
-1. **Linear Regression from scratch – complete pipeline:** Implement a reusable model with `fit()`, `predict()` and `score()` methods. Support multiple features, an intercept, batch gradient descent and configurable learning rate/epochs.
-2. **Normal Equation vs Gradient Descent:** Train both implementations on the same generated dataset. Compare learned coefficients, training time, predictions and MSE.
-3. **Regularisation:** Implement Ridge Regression by adding an L2 penalty to the objective. Compare it with ordinary least squares for multiple values of the regularisation parameter.
-4. **Lasso-style optimisation:** Implement L1-regularised linear regression using a suitable optimisation method such as subgradient descent or coordinate descent. Compare coefficient values with ordinary least squares.
-5. **Multicollinearity experiment:** Create two strongly correlated input features. Fit a model, inspect its coefficients, remove or combine one feature, and compare coefficient stability and test performance.
-6. **Learning curves:** Train models using progressively larger portions of a training dataset. Plot training and validation error against the number of training samples.
-7. **K-fold cross-validation:** Implement K-fold cross-validation without scikit-learn. Evaluate a linear regression model across five folds and report the mean and standard deviation of the selected metric.
-8. **Robustness to noisy data:** Generate datasets with different noise levels and different numbers of outliers. Measure how the fitted coefficients and test metrics change.
+1. Derive the normal equation for multiple linear regression using matrix notation. Explain the role of the design matrix and why a pseudo-inverse may be used.
+2. Compare the normal equation and gradient descent in terms of computational complexity, memory requirements, convergence and suitability for large datasets.
+3. Explain multicollinearity, how it affects coefficient estimates, and how it can be detected using correlation analysis or the Variance Inflation Factor (VIF).
+4. Explain Ridge and Lasso regression. Compare their penalty terms and describe how each affects coefficient values and feature selection.
+5. What is polynomial regression? Explain why it is still considered a linear model in its parameters, even when polynomial features are used.
+6. Explain the bias-variance trade-off in regression. How do model complexity, training data size and regularisation influence it?
+7. What is K-fold cross-validation? Describe the procedure and explain why it can provide a more reliable estimate of generalisation performance than a single train-test split.
+8. Explain heteroscedasticity and its consequences. Discuss possible ways to detect and address it, including residual plots, transformations and weighted least squares.
 
 ## Critical Thinking
 
-1. **Overfitting investigation:** Generate a nonlinear dataset and fit polynomial models of degrees 1, 2, 5 and 10. Compare training and test errors and identify which model generalises best.
-2. **Data leakage demonstration:** Build a preprocessing and regression pipeline. Deliberately scale the complete dataset before splitting, then compare it with scaling fitted only on the training data. Explain the practical effect using the measured results.
-3. **A misleading metric:** Construct or generate a dataset where a model has a seemingly good R² score but still makes large errors for a particular range of target values. Use plots and subgroup metrics to demonstrate the issue.
-4. **Extrapolation risk:** Fit a model using a restricted range of input values, then predict far outside that range. Compare extrapolated predictions with the known data-generating function and quantify the error.
-5. **Choose the right model:** Create a dataset with nonlinear structure, correlated features and noise. Compare ordinary linear, polynomial and Ridge regression using a held-out test set. Justify the final choice using evidence.
-6. **Feature usefulness:** Add several irrelevant and noisy features to a dataset. Measure how model performance and coefficient estimates change. Test whether regularisation improves generalisation.
-7. **Non-constant variance:** Generate data whose noise increases with the input value. Plot residuals, compare errors across input ranges and test a transformation or weighted fitting approach.
-8. **Design a fair evaluation:** Given a synthetic dataset with a time-ordered feature such as monthly demand, compare a random train-test split with a chronological split. Determine which evaluation better represents prediction on future observations and support the decision with results.
+1. A house-price model has a high R² score but consistently underestimates expensive houses. Explain how this can happen, what analysis would reveal it, and how you would improve the model.
+2. A model performs extremely well on training data but poorly on unseen data. Analyse possible causes and propose a systematic approach to diagnose and resolve the problem.
+3. A dataset contains two features that are almost perfectly correlated. Explain why the model may still make accurate predictions while producing unstable or difficult-to-interpret coefficients.
+4. A researcher standardises the entire dataset before splitting it into training and testing sets. Evaluate whether this creates data leakage, explain why, and describe the correct procedure.
+5. A linear model is used to predict drone battery life from payload weight, wind speed and flight speed. Discuss whether a linear relationship is reasonable, what interactions or nonlinear effects might exist, and how you would test the assumptions.
+6. Two regression models have the following results: Model A has lower training MSE but higher testing MSE than Model B. Which model would you prefer for deployment, and what additional evidence would you examine before deciding?
+7. A dataset contains several extreme observations. Discuss how outliers can affect least-squares regression, how to distinguish errors from valid rare observations, and when removing an outlier would be inappropriate.
+8. You must predict future monthly sales using historical data that has a clear upward trend and seasonal patterns. Explain why a random train-test split may give an overly optimistic estimate and design a more appropriate evaluation strategy.
