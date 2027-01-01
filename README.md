@@ -2,7 +2,27 @@
 
 This README outlines the tasks planned for the current learning phase.
 
-## Task 1 – Drone Basics
+## Task 1 – Drone Basics: UAV Fundamentals and Industry Report
+
+**Deliverable:** A Word document or Google Doc report.
+
+**File name:** `[Your name]_Task 1_Year 2_AI`
+
+**Length:** Minimum 5 pages, excluding the index and references.
+
+**Topics to cover:**
+1. What is a drone?
+2. History of Unmanned Aerial Vehicles (UAVs).
+3. Types of UAVs.
+4. Mechanical components of multirotor drones.
+5. Electronic components of multirotor drones.
+6. The six degrees of freedom of a drone.
+7. How a drone flies.
+8. Free-body diagrams of a multirotor and a fixed-wing UAV in flight.
+9. Purposes and uses of different types of UAVs. Include general applications and a few original ideas.
+10. Famous drone companies in India and abroad, with a brief introduction to each.
+
+The report should be clearly structured, technically accurate, and include labelled diagrams where useful. Add an index and a references section.
 
 ## Task 2 – Python Basics
 - Python fundamentals
@@ -46,6 +66,7 @@ This README outlines the tasks planned for the current learning phase.
 
 ## Supporting Resources
 
-Separate folders will be maintained for:
+A single `resources and datasets/` folder will be maintained for:
+- **Resources** – learning material, documentation, and useful links.
 - **Datasets** – datasets used across the tasks.
 - **Interview Questions** – task-wise interview and review questions.
