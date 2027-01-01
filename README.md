@@ -56,10 +56,17 @@ Build a Linear Regression model using the training dataset and evaluate its perf
 
 ----- Task Review -----
 
-## Task 6 – Deep Learning Basics
-- Perceptron and related fundamentals
-- Artificial Neural Networks (ANN)
-- Recurrent Neural Networks (RNN)
+## Task 6 – Deep Learning Basics: Feed-Forward Neural Network
+
+### Task: Bank Marketing Neural Network
+
+Using the **Bank Marketing dataset**, implement a **feed-forward Neural Network** to predict whether a customer will subscribe to a term deposit.
+
+**Requirements:**
+- Preprocess the numerical and categorical features appropriately.
+- Train and test the neural network.
+- Evaluate its performance using suitable classification metrics.
+- Plot the training and validation performance, and briefly analyse the results.
 
 ----- Task Review -----
 
