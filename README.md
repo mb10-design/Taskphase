@@ -10,26 +10,26 @@ This README outlines the tasks planned for the current learning phase.
 - Pandas
 - Object-Oriented Programming (OOP)
 
-## Task Review
+----- Task Review -----
 
 ## Task 3 – Machine Learning Basics: Linear Regression
 
-## Task Review
+----- Task Review -----
 
 ## Task 4 – Logistic Regression
 
-## Task Review
+----- Task Review -----
 
 ## Task 5 – K-Means Clustering
 
-## Task Review
+----- Task Review -----
 
 ## Task 6 – Deep Learning Basics
 - Perceptron and related fundamentals
 - Artificial Neural Networks (ANN)
 - Recurrent Neural Networks (RNN)
 
-## Task Review
+----- Task Review -----
 
 ## Task 7 – Convolutional Neural Networks (CNN)
 
