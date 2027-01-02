@@ -72,8 +72,35 @@ Using the **Bank Marketing dataset**, implement a **feed-forward Neural Network*
 
 ## Task 7 – Convolutional Neural Networks (CNN)
 
-## Task 8 – YOLO
-- Final task
+## Task 8 – YOLO: Drone and Person Detection
+
+### Part 1: YOLO Architecture Study
+
+Study the architecture of YOLO models and explain:
+- The key components and working of a YOLO architecture.
+- How YOLO performs object detection.
+- Why YOLO can be preferable to other object detection approaches, considering factors such as detection accuracy, inference speed, and real-time performance.
+- The differences between relevant YOLO versions or model variants.
+
+### Part 2: Drone and Person Detection
+
+Build **two YOLO models**:
+- One model to detect drones.
+- One model to detect people.
+
+**Requirements:**
+- Use any suitable YOLO version.
+- Use public datasets or create your own dataset.
+- Train and evaluate both models.
+- For each input frame, detect the relevant objects, count the number of drones and people detected, and display the counts on the frame along with the detection results.
+- Aim to achieve the best possible results. Discuss the dataset, training choices, and evaluation results.
+
+### Bonuses
+
+1. **Single-model approach:** Combine the drone and person detection tasks into one YOLO model that detects both classes and displays their respective counts in each frame.
+2. **From-scratch implementation:** Implement the YOLO architecture from scratch.
+
+----- Task Review -----
 
 ## Task 9 – Dual Boot, Ubuntu, ROS 2 and Gazebo
 - Set up a dual-boot environment.
